@@ -1,4 +1,4 @@
-# Home CDP4-Batch-Editor wiki
+# CDP4-Batch-Editor wiki
 
 ## What is the CDP4-Batch-Editor
 
