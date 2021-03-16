@@ -1,6 +1,6 @@
 # Command arguments
 
-The CDP4-BatchEditor Community Edition is Command Line tool. It can run from CommandLine using arguments.
+The COMET-BatchEditor Community Edition is Command Line tool. It can run from CommandLine using arguments.
 The following arguments are mandatory:
 
 - `-s, --server` (Default: https://cdp4services-test.cdp4.org) Uri of CDP server to connect to
@@ -11,12 +11,12 @@ The following arguments are mandatory:
 
 - `-p, --password` (Default: pass) Password associated to the username to connect with
 
-It is also possible to run the CDP4-BatchEditor without any arguments to list the available commands
+It is also possible to run the COMET-BatchEditor without any arguments to list the available commands
 
 - `--dry`                   (Default: false) Perform a dry run, i.e. do not commit any changes to persistent data
                           store.
 
-- `--action`                see [action](https://github.com/RHEAGROUP/CDP4-BatchEditor-Community-Edition/wiki/AvailableCommands)
+- `--action`                see [action](https://github.com/RHEAGROUP/COMET-BatchEditor-Community-Edition/wiki/AvailableCommands)
 
 - `--parameters`            Comma-separated list of short names of parameters. Use in conjunction with
                           --action=add-parameters | remove-parameters | change-parameter-ownership | subscribe |
@@ -36,7 +36,7 @@ It is also possible to run the CDP4-BatchEditor without any arguments to list th
                           the given domains. If not specified all domains will be included.
 
 - `--excluded-owners`       Comma-separated list of short names of domains of expertise. Use in conjunction with
-                          [action](https://github.com/RHEAGROUP/CDP4-BatchEditor-Community-Edition/wiki/AvailableCommands). The specified action will only be applied to Element Definitions not owned by one
+                          [action](https://github.com/RHEAGROUP/COMET-BatchEditor-Community-Edition/wiki/AvailableCommands). The specified action will only be applied to Element Definitions not owned by one
                           of the given domains. The `--included-owners` will be processed before the `--excluded-owners`.
 
 
