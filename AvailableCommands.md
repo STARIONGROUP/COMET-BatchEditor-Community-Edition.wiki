@@ -1,4 +1,4 @@
-# Available Commands in the COMET-Batch-Editor
+# Available Commands in the CDP4-COMET-Batch-Editor
 
 The [command argument](https://github.com/RHEAGROUP/COMET-BatchEditor-Community-Edition/wiki/CommandArguments) that defines what action should be performed
 It can have any one of these values:

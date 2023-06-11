@@ -1,6 +1,6 @@
 # Command arguments
 
-The COMET-BatchEditor Community Edition is Command Line tool. It can run from CommandLine using arguments.
+The CDP4-COMET-BatchEditor Community Edition is Command Line tool. It can run from CommandLine using arguments.
 The following arguments are mandatory:
 
 - `-s, --server` (Default: https://cdp4services-test.cdp4.org) Uri of CDP server to connect to
