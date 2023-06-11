@@ -1,4 +1,4 @@
-## Batch Edtiro
+## Batch Editor
 1. [[Home]]
 1. [[Availble Commands|AvailableCommands]]
 1. [[Commandline Arguments|CommandArguments]]
