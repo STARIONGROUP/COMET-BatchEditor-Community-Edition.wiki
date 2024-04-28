@@ -21,4 +21,4 @@ This example command will add a subscription for the domain of expertise with th
 
     -s http://localhost:5000 -u admin -p pass --action Subscribe -m LOFT --parameters n_items --element-definition a1mil_layer_kapton_on_BEE_boxes --domain THE
 
-###### For more example please have a look at the [Command example](https://github.com/RHEAGROUP/COMET-BatchEditor-Community-Edition/blob/development/CommandExamples.md) file 
+###### For more example please have a look at the [Command example](https://github.com/STARIONGROUP/COMET-BatchEditor-Community-Edition/blob/development/CommandExamples.md) file 

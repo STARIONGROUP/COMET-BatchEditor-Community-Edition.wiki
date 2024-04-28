@@ -16,7 +16,7 @@ It is also possible to run the COMET-BatchEditor without any arguments to list t
 - `--dry`                   (Default: false) Perform a dry run, i.e. do not commit any changes to persistent data
                           store.
 
-- `--action`                see [action](https://github.com/RHEAGROUP/COMET-BatchEditor-Community-Edition/wiki/AvailableCommands)
+- `--action`                see [action](https://github.com/STARIONGROUP/COMET-BatchEditor-Community-Edition/wiki/AvailableCommands)
 
 - `--parameters`            Comma-separated list of short names of parameters. Use in conjunction with
                           --action=add-parameters | remove-parameters | change-parameter-ownership | subscribe |
@@ -36,7 +36,7 @@ It is also possible to run the COMET-BatchEditor without any arguments to list t
                           the given domains. If not specified all domains will be included.
 
 - `--excluded-owners`       Comma-separated list of short names of domains of expertise. Use in conjunction with
-                          [action](https://github.com/RHEAGROUP/COMET-BatchEditor-Community-Edition/wiki/AvailableCommands). The specified action will only be applied to Element Definitions not owned by one
+                          [action](https://github.com/STARIONGROUP/COMET-BatchEditor-Community-Edition/wiki/AvailableCommands). The specified action will only be applied to Element Definitions not owned by one
                           of the given domains. The `--included-owners` will be processed before the `--excluded-owners`.
 
 
