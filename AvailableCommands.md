@@ -25,6 +25,9 @@ Set the ownership of all parameters provided to the provided owner.
 - >###### ChangeDomain
 Change the owner of an element definition and it's related element usages. It also applies on all or specified parameters, parameter override, parameter subscription.
 
+- >###### Override
+Create Parameter Overrides for Parameters with given short names.
+
 - >###### RemoveOptionDependence
 Remove option dependence from selected parameters and overrides for element definitions and usages selected categories.
 
