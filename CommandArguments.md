@@ -31,6 +31,10 @@ It is also possible to run the COMET-BatchEditor without any arguments to list t
                           in conjunction with --action. The specified action will only be applied to the given
                           Element Definition and its subtree of contained Element Definitions.
 
+- `--requirements-specification`   Short name of a Requirements Specification that sets the Requirements Specification. 
+                          Use in conjunction with --action=AddRequirementParameters | RemoveRequirementParameters.
+                          The specified action will only be applied to the given RequirementsSepcification's subtree of contained Requirements.
+
 - `--included-owners`       Comma-separated list of short names of domains of expertise. Use in conjunction with
                           --action. The specified action will only be applied to Element Definitions owned by one of
                           the given domains. If not specified all domains will be included.
