@@ -19,9 +19,9 @@ It is also possible to run the COMET-BatchEditor without any arguments to list t
 - `--action`                see [action](https://github.com/STARIONGROUP/COMET-BatchEditor-Community-Edition/wiki/AvailableCommands)
 
 - `--parameters`            Comma-separated list of short names of parameters. Use in conjunction with
-                          --action=add-parameters | remove-parameters | change-parameter-ownership | subscribe |
-                          apply-state-dependence | remove-state-dependence | apply-option-dependence |
-                          remove-option-dependence.
+                          --action=AddParameters | RemoveParameters | AddRequirementParameters | RemoveRequirementParameters
+                          | ChangeDomain | Subscribe| Override | ApplyStateDependence | RemoveStateDependence
+                          | ApplyOptionDependence | RemoveOptionDependence.
 
 - `--categories`            Comma-separated list of short names of categories. Use in conjunction with --action. The
                           specified action will only be applied to Element Definitions that are a member of at least
@@ -45,13 +45,13 @@ It is also possible to run the COMET-BatchEditor without any arguments to list t
 
 
 - `--domain`                Short name of a domain-of-expertise owner or subscriber. Use in conjunction with
-                          `--action=add-parameters` | `change-parameter-ownership` | `set-subscription-switch` | `subscribe`.
+                          `--action=AddParameters` | `ChangeParameterOwnership` | `SetSubscriptionSwitch` | `Subscribe`.
 
 
 - `--to-domain`             Short name of a domain-of-expertise to change to. Use in conjunction with `--change-domain.
 
 - `--state`                 Short name of an actual finite state list on which to make parameters state dependent. Use
-                          in conjunction with --action=apply-state-dependence and --parameters.
+                          in conjunction with --action=ApplyStateDependence | RemoveStateDependence and --parameters.
 
 - `--parameter-switch`      Set switch on all subscriptions on parameters or parameter overrides owned by --domain.
                           Possible value is: COMPUTED | MANUAL | REFERENCE.
@@ -59,11 +59,11 @@ It is also possible to run the COMET-BatchEditor without any arguments to list t
 - `--report`                (Default: false) Report the element definitions, parameters and parameter subscriptions in a CSV file.
 
 - `--parameter-group`       Name of a parameter group into which new parameters will be added. If it does not exist,
-                          the parameter group will be created. Use in conjunction with `--action=add-parameters`.
+                          the parameter group will be created. Use in conjunction with `--action=AddParameters`.
 
 - `--scale`                 Short name of a measurement scale to be assigned to selected parameters. The assignment
                           will only be performed if the scale is one of the possible scales of the parameter. Use in
-                          conjunction with `--action=set-scale` and `--parameters`.
+                          conjunction with `--action=SetScale` and `--parameters`.
 
 - `-i, --iteration`         The iteration short name to work on
 
