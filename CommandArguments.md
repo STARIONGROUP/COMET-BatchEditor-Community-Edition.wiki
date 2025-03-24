@@ -19,11 +19,11 @@ It is also possible to run the COMET-BatchEditor without any arguments to list t
 - `--action`                see [action](https://github.com/STARIONGROUP/COMET-BatchEditor-Community-Edition/wiki/AvailableCommands)
 
 - `--parameters`            Comma-separated list of short names of parameters. Use in conjunction with
-                          --action=AddParameters | RemoveParameters | AddRequirementParameters | RemoveRequirementParameters
-                          | ChangeDomain | Subscribe| Override | ApplyStateDependence | RemoveStateDependence
-                          | ApplyOptionDependence | RemoveOptionDependence.
+                          `--action=AddParameters` | `RemoveParameters` | `AddRequirementParameters` | `RemoveRequirementParameters`
+                          | `ChangeDomain` | `Subscribe` | `Override` | `ApplyStateDependence` | `RemoveStateDependence`
+                          | `ApplyOptionDependence` | `RemoveOptionDependence`.
 
-- `--categories`            Comma-separated list of short names of categories. Use in conjunction with --action. The
+- `--categories`            Comma-separated list of short names of categories. Use in conjunction with `--action`. The
                           specified action will only be applied to Element Definitions that are a member of at least
                           one of the given categories.
 
@@ -32,11 +32,11 @@ It is also possible to run the COMET-BatchEditor without any arguments to list t
                           Element Definition and its subtree of contained Element Definitions.
 
 - `--requirements-specification`   Short name of a Requirements Specification that sets the Requirements Specification. 
-                          Use in conjunction with --action=AddRequirementParameters | RemoveRequirementParameters.
+                          Use in conjunction with `--action=AddRequirementParameters` | `RemoveRequirementParameters`.
                           The specified action will only be applied to the given RequirementsSepcification's subtree of contained Requirements.
 
 - `--included-owners`       Comma-separated list of short names of domains of expertise. Use in conjunction with
-                          --action. The specified action will only be applied to Element Definitions owned by one of
+                          `--action`. The specified action will only be applied to Element Definitions owned by one of
                           the given domains. If not specified all domains will be included.
 
 - `--excluded-owners`       Comma-separated list of short names of domains of expertise. Use in conjunction with
@@ -51,10 +51,10 @@ It is also possible to run the COMET-BatchEditor without any arguments to list t
 - `--to-domain`             Short name of a domain-of-expertise to change to. Use in conjunction with `--change-domain.
 
 - `--state`                 Short name of an actual finite state list on which to make parameters state dependent. Use
-                          in conjunction with --action=ApplyStateDependence | RemoveStateDependence and --parameters.
+                          in conjunction with `--action=ApplyStateDependence` | `RemoveStateDependence` and `--parameters`.
 
-- `--parameter-switch`      Set switch on all subscriptions on parameters or parameter overrides owned by --domain.
-                          Possible value is: COMPUTED | MANUAL | REFERENCE.
+- `--parameter-switch`      Set switch on all subscriptions on parameters or parameter overrides owned by `--domain`.
+                          Possible value is: `COMPUTED` | `MANUAL` | `REFERENCE`.
 
 - `--report`                (Default: false) Report the element definitions, parameters and parameter subscriptions in a CSV file.
 
